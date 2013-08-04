@@ -27,7 +27,9 @@ Defines what roles an oauth client is allowed to request
 * 1..N Roles
 * 1..N UserRoleMappings
 * 1..N ScopeMappings
-* 1..N RequiredCredential
+* 1..N RequiredCredential for users
+* 1..N RequiredCredential for resources
+* 1..N RequiredCredential for oauth clients
 * 1..N Resource
 
 ### Default Realm Roles
