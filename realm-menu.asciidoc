@@ -2,6 +2,7 @@
 ** New User
 ** Query User
 *** Role Mappings
+*** Credential Management
 * OAuth Accounts
 ** New OAuth Account
 ** Query OAuth Account
