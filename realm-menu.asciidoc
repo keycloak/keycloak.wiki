@@ -6,7 +6,9 @@
 * OAuth Accounts
 ** New OAuth Account
 ** Query OAuth Account
+*** Relative URIs
 *** Scope Mapping
+*** Credential Management
 * Applications
 ** New Application
 ** Select Box
@@ -20,6 +22,8 @@
 ***** New OAuth Account Defaults
 ***** New Custom Scope Group
 *** Scope Mapping
+*** Relative URIs
+*** Credential Management
 * Realm Settings
 * Realm Roles
 ** New Role
