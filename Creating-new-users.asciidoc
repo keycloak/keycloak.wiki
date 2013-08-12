@@ -1,11 +1,15 @@
 Here's my thoughts on creating new users.  Users can be created from
 
 * JSON file import
+* Social Login
 * Registration
 * Admin console
 
 === JSON File Import
 For JSON file import, everything about the user can be specified.  Username, first last name, attributes, and all credentials.
+
+=== Social Login
+A social login will implicitly register the user.
 
 === Registration Page
 For Registration, I'm thinking of the following page flow:
