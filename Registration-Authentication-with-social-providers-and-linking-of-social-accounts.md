@@ -12,7 +12,7 @@
 **3. Linking social accounts for existing users**
 * User is already registered and authenticated in Keycloak, but his keycloak account is not linked with social provider "x"
 * In Keycloak UI, there will be possibility to link account with various social providers. So after successful social login will be Keycloak account linked with social provider account. Next time user will be able to login with this social provider (flow 2)
-* In case that this social account is already linked with other social account, the error will be thrown and linking won't happen (For example: Keycloak user "john" wants to link Google account "mposolda@gmail.com", but this Google account "mposolda@gmail.com" is already linked with other Keycloak user "james"). We shouldn't allow to link same Social account with more Keycloak accounts.
+* In case that this social account is already linked with other Keycloak account, the error will be thrown and linking won't happen (For example: Keycloak user "john" wants to link Google account "mposolda@gmail.com", but this Google account "mposolda@gmail.com" is already linked with other Keycloak user "james"). We shouldn't allow to link same Social account with more Keycloak accounts.
 * Thanks to this, user can have more linked social accounts (For example user "mposolda@gmail.com" will be linked with Google user "mposolda@gmail.com" and Twitter user "MarekPosolda"). He could also have more linked social accounts of same social provider (For example 2 Google accounts linked with same Keycloak user)
 
 **4. Unlinking social accounts for existing users**
