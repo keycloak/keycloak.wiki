@@ -11,8 +11,9 @@
 
 **3. Linking social accounts for existing users**
 * User is already registered and authenticated in Keycloak, but his keycloak account is not linked with social provider "x"
-* In Keycloak UI, there will be possibility to link account with various social providers. So after successful social login will be Keycloak account linked with social provider account. Next time user will be able to login with this social provider (point 2)
-* User can have more linked social accounts (For example user "mposolda@gmail.com" will be linked with Google user "mposolda@gmail.com" and Twitter user "MarekPosolda"). He could also have more linked social accounts of same social provider (For example 2 Google accounts linked with same Keycloak user)
+* In Keycloak UI, there will be possibility to link account with various social providers. So after successful social login will be Keycloak account linked with social provider account. Next time user will be able to login with this social provider (flow 2)
+* In case that this social account is already linked with other social account, the error will be thrown and linking won't happen (For example: Keycloak user "john" wants to link Google account "mposolda@gmail.com", but this Google account "mposolda@gmail.com" is already linked with other Keycloak user "james"). We shouldn't allow to link same Social account with more Keycloak accounts.
+* Thanks to this, user can have more linked social accounts (For example user "mposolda@gmail.com" will be linked with Google user "mposolda@gmail.com" and Twitter user "MarekPosolda"). He could also have more linked social accounts of same social provider (For example 2 Google accounts linked with same Keycloak user)
 
 **4. Unlinking social accounts for existing users**
 * User has possibility to unlink previously linked social accounts.
@@ -24,4 +25,4 @@
 * Keycloak should recognize that user with this email/username already exists, so it shouldn't try to register new user but instead link this user with existing Keycloak account "aaa@gmail.com"
 * If user confirm that he wants to link account, he needs to authenticate again to Keycloak by some other way. So we should likely redirect to login form at this moment, so user needs to authenticate again 
 
-**NOTE:** Link accounts without any re-authentication could lead to security hole. Especially in case when social provider isn't verifying email addresses of it's users. AFAIK most of social providers are doing it, but we probably shouldn't rely on it
+**NOTE:** Flow 5 is similar to flow 3. Both flows are about linking social provider with existing KeyCloak account. Only difference is, that in case 5 is user not authenticated to KeyCloak before the flow startup. Flow 5 is a bit more complex because linking accounts without re-authentication to Keycloak could lead to security hole. Especially in case when social provider doesn't verify email addresses of it's users. AFAIK most of social providers are doing it, but we probably shouldn't rely on it and force users to re-authenticate (or maybe control the behaviour with the realm configuration option)
