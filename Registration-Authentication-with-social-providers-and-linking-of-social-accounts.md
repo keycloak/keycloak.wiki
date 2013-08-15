@@ -3,7 +3,7 @@
 * On login/registration screen there will be links to registered social providers (Facebook, Google, Twitter...) for given realm. User can use them to trigger social login
 * After successful social login is user registered to Keycloak
 
-**NOTE:** Some attributes will be prefilled from social provider, but not all. Should we redirect to registration screen at this point where can user fill password/credentials and missing attributes (For example email, which is not provided by Twitter) ? Maybe administrator could control this via configuration option (Check whether it's mandatory for users to have password/OTP or it's sufficient to have just social provider (In second case could be user logged just via social provider))
+**NOTE:** Some attributes will be prefilled from social provider, but not all. Should we redirect to registration screen at this point where can user fill password/credentials and missing attributes (For example email, which is not provided by Twitter) ? Maybe administrator could control this via configuration option (Check whether it's mandatory for users to have password/OTP or it's sufficient to have just social provider (In second case could be user logged just via social provider)). Related JIRA is https://issues.jboss.org/browse/KEYCLOAK-25
 
 **2. Login flow**
 * User is already registered in Keycloak as user "x" and his account is linked with social network "y"
