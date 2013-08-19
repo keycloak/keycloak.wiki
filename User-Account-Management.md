@@ -3,7 +3,7 @@ User should be able to manage their accounts themselves. This should be implemen
 User should be able to manage:
 
 * User profile - view and change user profile
-* Password - change password (including setting password if none is set, for example if logged in with social)
+* Password - change and recover password (and set password if none is set, i.e. social login)
 * Manage TOTP - view and configure totp
 * Social accounts - view linked accounts, link/unlink accounts
 * Authorized application - view authorized applications (including scopes) and de-authorize apps
