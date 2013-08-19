@@ -1,13 +1,20 @@
 User should be able to manage their accounts themselves. This should be implemented as part of the forms module (using jsf).
 
-User should be able to manage:
+User should be able to:
 
-* User profile - view and change user profile
-* Password - change and recover password (and set password if none is set, i.e. social login)
-* Manage TOTP - view and configure totp
-* Social accounts - view linked accounts, link/unlink accounts
-* Authorized application - view authorized applications (including scopes) and de-authorize apps
+* Register account - only if self-registration is allowed by realm
+* View and update their user profile
+* Change password (including setting one if logged in with social)
+* Recover password
+* View TOTP settings
+* Configure TOTP
+* Remove TOTP (if not required by realm)
+* View linked social accounts
+* Link social account
+* Unlink social account
+* View authorized application (including scopes)
+* De-authorize application
 
-A user could potentially also be able to view roles, groups, applications, etc.
+Should a user be able to view groups, roles and applications as well?
 
-There can be a link to manage your account from the login page, but I guess there should also be a well known URL that users can go to (for example www.keycloak.com/account)
+There can be a link to manage your account from the login page, but there should also be a well known URL that users can go to (for example www.keycloak.com/account)
