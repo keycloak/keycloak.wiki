@@ -2,6 +2,7 @@ User should be able to manage their accounts themselves. This should be implemen
 
 User should be able to:
 
+* Login - SSO login to realm
 * Register account - only if self-registration is allowed by realm
 * View and update their user profile
 * Change password (including setting one if logged in with social)
