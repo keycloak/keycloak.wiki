@@ -19,3 +19,5 @@ User should be able to:
 Should a user be able to view groups, roles and applications as well?
 
 There can be a link to manage your account from the login page, but there should also be a well known URL that users can go to (for example www.keycloak.com/account)
+
+As an extension it all forms/pages aimed for end-users should be fully customizable. See https://issues.jboss.org/browse/KEYCLOAK-15
