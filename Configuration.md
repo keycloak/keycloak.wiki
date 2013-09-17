@@ -12,9 +12,9 @@ For example:
     keycloak.mail.smtp.port=25
 
 ### Social
-* keycloak.social.facebook.key - Facebook App ID
-* keycloak.social.facebook.secret - Facebook App Secret
-* keycloak.social.google.key - Google Client ID
-* keycloak.social.google.secret - Google Client Secret
-* keycloak.social.twitter.key - Twitter Client Key
-* keycloak.social.twitter.secret - Twitter Client Secret
+* `keycloak.social.facebook.key` - __Facebook App ID__
+* `keycloak.social.facebook.secret` - __Facebook App Secret__
+* `keycloak.social.google.key` - __Google Client ID__
+* `keycloak.social.google.secret` - __Google Client Secret__
+* `keycloak.social.twitter.key` - __Twitter Client Key__
+* `keycloak.social.twitter.secret` - __Twitter Client Secret__
