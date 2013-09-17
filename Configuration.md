@@ -1,9 +1,9 @@
 # Global configuration
 
 Currently, global configuration options of Keycloak are set using system properties.
-
+![http://test](test)
 ### Email
-To configure SMTP settings for sending emails, use standard JavaMail (see https://javamail.java.net/nonav/docs/api/com/sun/mail/smtp/package-summary.html) properties prefixed with Keycloak. For example:
+To configure SMTP settings for sending emails, use standard ![https://javamail.java.net/nonav/docs/api/com/sun/mail/smtp/package-summary.html](JavaMail properties) prefixed with `keycloak`. For example:
     keycloak.mail.smtp.from=auto@keycloak.org
     keycloak.mail.smtp.host=localhost
     keycloak.mail.smtp.port=25
