@@ -1,19 +1,19 @@
 Must Have:
 
-* Fine grain import/export of keycloak store
-* LDAP/AD support
-* Audit Log
-* Acct Service oauth revocation
-* Social login remember me
-* Multi-tenant adapter abilities (for Travis)
-* Any bootstrap requirements Aerogear needs
+* Fine grain import/export of keycloak store (https://issues.jboss.org/browse/KEYCLOAK-309)
+* LDAP/AD support (https://issues.jboss.org/browse/KEYCLOAK-316)
+* Audit Log (https://issues.jboss.org/browse/KEYCLOAK-324)
+* Acct Service oauth revocation (https://issues.jboss.org/browse/KEYCLOAK-312)
+* Social login remember me (https://issues.jboss.org/browse/KEYCLOAK-332)
+* Brute force attack protection (https://issues.jboss.org/browse/KEYCLOAK-81)
+* Email notifications on audit events (https://issues.jboss.org/browse/KEYCLOAK-253)
+* Mobile adapters (https://issues.jboss.org/browse/KEYCLOAK-308, https://issues.jboss.org/browse/KEYCLOAK-307, https://issues.jboss.org/browse/KEYCLOAK-306)
 * Admin console needs to be rebrandable and support different themes. 
-This is an Aerogear requirement
+This is an Aerogear requirement (https://issues.jboss.org/browse/KEYCLOAK-384)
 * Server needs to be able to run on Resteasy 2.3.6 (EAP 6.x).  A must if 
 we want to get keycloak into EAP through UPS.
-* Brute force attack protection / Max failed login attempts
-* Email notifications on certain events - related to audit log and your China warning idea, but things like sending users an email when failed login attempts has occured
-* Mobile adapters - I can sort out a Cordova adapter (it's just a wrapper for keycloak.js), and we just need to document (maybe create examples) on how to use AeroGear for iOS and Android native
+* Multi-tenant adapter abilities (for Travis)
+* Any bootstrap requirements Aerogear needs
 
 Would like to have:
 * Jira adapter.  Have a good idea on how to implement, just need to find 
