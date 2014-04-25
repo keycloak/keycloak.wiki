@@ -2,7 +2,7 @@ Must Have:
 
 * Fine grain import/export of keycloak store (https://issues.jboss.org/browse/KEYCLOAK-309)
 * LDAP/AD support (https://issues.jboss.org/browse/KEYCLOAK-316)
-* Audit Log (https://issues.jboss.org/browse/KEYCLOAK-324)
+* ~~Audit Log (https://issues.jboss.org/browse/KEYCLOAK-324)~~
 * Acct Service oauth revocation (https://issues.jboss.org/browse/KEYCLOAK-312)
 * Social login remember me (https://issues.jboss.org/browse/KEYCLOAK-332)
 * Brute force attack protection (https://issues.jboss.org/browse/KEYCLOAK-81)
