@@ -8,8 +8,8 @@ Must Have:
 * Brute force attack protection (https://issues.jboss.org/browse/KEYCLOAK-81)
 * Email notifications on audit events (https://issues.jboss.org/browse/KEYCLOAK-253)
 * Mobile adapters (~~https://issues.jboss.org/browse/KEYCLOAK-308~~, https://issues.jboss.org/browse/KEYCLOAK-307, https://issues.jboss.org/browse/KEYCLOAK-306)
-* Admin console needs to be rebrandable and support different themes. 
-This is an Aerogear requirement (https://issues.jboss.org/browse/KEYCLOAK-384)
+* ~~Admin console needs to be rebrandable and support different themes. 
+This is an Aerogear requirement (https://issues.jboss.org/browse/KEYCLOAK-384)~~
 * Server needs to be able to run on Resteasy 2.3.6 (EAP 6.x).  A must if 
 we want to get keycloak into EAP through UPS.
 * Multi-tenant adapter abilities (for Travis)
