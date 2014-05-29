@@ -6,12 +6,14 @@ $ cd keycloak
 $ mvn install
 
 3. Build javadoc and jaxrs-doc
+'''
 $ mvn javadoc:javadoc
 # This is for jaxrs-docs
 $ cd services
 $ mvn package
 # back to root keycloak dir
 $ cd ..
+'''
 
 4. Upload to Nexus (from project root)
 $ mvn -Pdistribution deploy
