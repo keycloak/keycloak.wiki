@@ -1,3 +1,5 @@
+* [Keycloak-release-manual-testing](https://github.com/keycloak/keycloak/wiki/Keycloak-release-manual-testing)
+
 * Get from github
 ```
 $ git@github.com:keycloak/keycloak.git
