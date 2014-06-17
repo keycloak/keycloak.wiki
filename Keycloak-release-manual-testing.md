@@ -22,3 +22,7 @@ Test:
 ** Audit Listener Sysout
 ** Audit Provider Mem
 ** Auth Properties
+
+CI:
+
+* Make sure all builds pass (except DB2)
