@@ -23,7 +23,7 @@ Test:
         * Angular Product (http://localhost:8080/angular-product/)
         * Third Party (http://localhost:8080/oauth-client/)
         * Third Party CDI (http://localhost:8080/oauth-client-cdi/)
-    * JS Console
+    * JS Console (local and remote)
     * Theme
     * Providers
         * Audit Listener Sysout
