@@ -7,7 +7,7 @@ Test on:
 
 CI:
 
-* Make sure all builds pass (except DB2) - https://jenkins.mw.lab.eng.bos.redhat.com/hudson/view/Keycloak/
+* Make sure all builds pass (except those which are disabled like DB2, OracleDS and MSAD) - https://jenkins.mw.lab.eng.bos.redhat.com/hudson/view/Keycloak/
 
 Test:
 
