@@ -8,20 +8,21 @@ Test on:
 Test:
 
 * Admin console
-* Demo
-    * Customer Portal
-    * Customer Portal JS
-    * Customer Portal CLI    
-    * Admin Access
-    * Product
-    * Angular Product
-    * Third Party
-* JS Console
-* Theme
-* Providers
-    * Audit Listener Sysout
-    * Audit Provider Mem
-    * Auth Properties
+* Examples
+    * Demo
+        * Customer Portal
+        * Customer Portal JS
+        * Customer Portal CLI    
+        * Admin Access
+        * Product
+        * Angular Product
+        * Third Party
+    * JS Console
+    * Theme
+    * Providers
+        * Audit Listener Sysout
+        * Audit Provider Mem
+        * Auth Properties
 
 CI:
 
