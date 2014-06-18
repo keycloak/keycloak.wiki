@@ -6,7 +6,7 @@ Test on:
 * WildFly 8.1.0.Final
 
 CI:
-
+http://localhost:8080/customer-portal/
 * Make sure all builds pass (except those which are disabled like DB2, OracleDS and MSAD) - https://jenkins.mw.lab.eng.bos.redhat.com/hudson/view/Keycloak/
 
 Test:
