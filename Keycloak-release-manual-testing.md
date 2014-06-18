@@ -14,15 +14,15 @@ Test:
 * Admin console
 * Examples
     * Demo (local and remote)
-        * Customer Portal (http://localhost:8080/customer-portal/)
-        * Customer Admin (http://localhost:8080/customer-portal/admin/admin.jsp)
-        * Customer Portal JS (http://localhost:8080/customer-portal-js/)
+        * Customer Portal ([http://localhost:8080/customer-portal/])
+        * Customer Admin ([http://localhost:8080/customer-portal/admin/admin.jsp])
+        * Customer Portal JS ([http://localhost:8080/customer-portal-js/])
         * Customer Portal CLI    
-        * Admin Access (http://localhost:8080/admin-access/admin/admin.jsp)
-        * Product (http://localhost:8080/product-portal/)
-        * Angular Product (http://localhost:8080/angular-product/)
-        * Third Party (http://localhost:8080/oauth-client/)
-        * Third Party CDI (http://localhost:8080/oauth-client-cdi/)
+        * Admin Access ([http://localhost:8080/admin-access/admin/admin.jsp])
+        * Product ([http://localhost:8080/product-portal/])
+        * Angular Product ([http://localhost:8080/angular-product/])
+        * Third Party ([http://localhost:8080/oauth-client/])
+        * Third Party CDI ([http://localhost:8080/oauth-client-cdi/])
     * JS Console (local and remote)
     * Theme
     * Providers
