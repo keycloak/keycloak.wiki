@@ -12,6 +12,11 @@ http://localhost:8080/customer-portal/
 Test:
 
 * Admin console
+* Social Login
+    * Google
+    * Twitter
+    * Facebook
+    * GitHub
 * Examples
     * Demo (local and remote)
         * <a href="http://localhost:8080/customer-portal/">Customer Portal</a>
