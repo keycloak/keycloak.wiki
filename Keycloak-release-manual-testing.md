@@ -14,7 +14,7 @@ Test:
 * Admin console
 * Examples
     * Demo (local and remote)
-        * http://localhost:8080/customer-portal/
+        * <a href="http://localhost:8080/customer-portal/">Customer Portal</a>
         * Customer Admin ([http://localhost:8080/customer-portal/admin/admin.jsp])
         * Customer Portal JS ([http://localhost:8080/customer-portal-js/])
         * Customer Portal CLI    
