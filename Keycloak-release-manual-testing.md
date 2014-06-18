@@ -13,7 +13,7 @@ Test:
 
 * Admin console
 * Examples
-    * Demo
+    * Demo (local and remote)
         * Customer Portal (http://localhost:8080/customer-portal/)
         * Customer Admin (http://localhost:8080/customer-portal/admin/admin.jsp)
         * Customer Portal JS (http://localhost:8080/customer-portal-js/)
