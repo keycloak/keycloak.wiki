@@ -15,14 +15,14 @@ Test:
 * Examples
     * Demo (local and remote)
         * <a href="http://localhost:8080/customer-portal/">Customer Portal</a>
-        * Customer Admin ([http://localhost:8080/customer-portal/admin/admin.jsp])
-        * Customer Portal JS ([http://localhost:8080/customer-portal-js/])
+        * <a href="http://localhost:8080/customer-portal/admin/admin.jsp">Customer Admin</a>
+        * <a href="http://localhost:8080/customer-portal-js/">Customer Portal JS</a>
         * Customer Portal CLI    
-        * Admin Access ([http://localhost:8080/admin-access/admin/admin.jsp])
-        * Product ([http://localhost:8080/product-portal/])
-        * Angular Product ([http://localhost:8080/angular-product/])
-        * Third Party ([http://localhost:8080/oauth-client/])
-        * Third Party CDI ([http://localhost:8080/oauth-client-cdi/])
+        * <a href="http://localhost:8080/admin-access/admin/admin.jsp">Admin Access</a>
+        * <a href="http://localhost:8080/product-portal/">Product</a>
+        * <a href="http://localhost:8080/angular-product/">Angular Product</a>
+        * <a href="http://localhost:8080/oauth-client/">Third Party</a>
+        * <a href="http://localhost:8080/oauth-client-cdi/">Third Party CDI</a>
     * JS Console (local and remote)
     * Theme
     * Providers
