@@ -50,3 +50,7 @@ $ git push --tags
 
 * Update Magnolia site to link keycloak docs and announcements.
 * Write a blog and email about release including links to download, migration guide, docs, and blurb about what's new
+
+* Update Bower
+* Update OpenShift Cartridge
+* Update Docker image
