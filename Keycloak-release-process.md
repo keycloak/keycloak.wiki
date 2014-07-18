@@ -51,6 +51,8 @@ $ git push --tags
 * Update Magnolia site to link keycloak docs and announcements.
 * Write a blog and email about release including links to download, migration guide, docs, and blurb about what's new
 
-* Update Bower
-* Update OpenShift Cartridge
-* Update Docker image
+* Update Bower (instructions TBD)
+* Update OpenShift Cartridge (instructions TBD)
+* Update Docker image (instructions TBD)
+* Run all integration tests against tag (instructions TBD)
+* Wait for sync to maven central (instructions TBD)
