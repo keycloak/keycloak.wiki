@@ -27,6 +27,7 @@ Persistence unit
 ### Examples
 
 Datasource:
+
     "connectionsJpa": {
         "default": {
             "dataSource": "java:jboss/datasources/KeycloakDS",
@@ -35,6 +36,7 @@ Datasource:
     }
 
 JDBC connection:
+
     "connectionsJpa": {
         "default": {
             "url": "jdbc:h2:mem:test",
