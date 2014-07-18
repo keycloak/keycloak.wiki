@@ -11,6 +11,7 @@ JDBC connection (testing)
 
 * url - JDBC connection url to use to connect to the database
 * driver - JDBC driver to use to connect to the database
+* driverDialect - Database dialect, in most cases this is not required
 * user - JDBC connection user name
 * password - JDBC connection password
 
