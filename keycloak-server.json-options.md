@@ -23,3 +23,24 @@ Persistence unit
 * databaseSchema - if specified the database schema is automatically verified or updated. Valid options are validate, update, create or create-drop
 * showSql - enable writing SQL statements to the console (alternatively set log category org.hibernate.SQL to DEBUG)
 * formatSql - enable pretty print of SQL statements to log or console
+
+### Examples
+
+Datasource:
+    "connectionsJpa": {
+        "default": {
+            "dataSource": "java:jboss/datasources/KeycloakDS",
+            "databaseSchema": "update"
+        }
+    }
+
+JDBC connection:
+    "connectionsJpa": {
+        "default": {
+            "url": "jdbc:h2:mem:test",
+            "driver": "org.h2.Driver",
+            "user": "sa",
+            "password": "",
+            "databaseSchema": "update"
+        }
+    }
