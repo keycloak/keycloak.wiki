@@ -1,5 +1,7 @@
 * [Keycloak-release-manual-testing](https://github.com/keycloak/keycloak/wiki/Keycloak-release-manual-testing)
 
+## Create release
+
 * Get from github
 ```
 $ git@github.com:keycloak/keycloak.git
@@ -48,11 +50,27 @@ $ git tag -a -m "1.0.0.Final" 1.0.0.Final
 $ git push --tags
 ```
 
+## Update Bower
+```
+$ git clone https://github.com/keycloak/keycloak-js-bower
+$ cp <keycloak.js from dist> dist/keycloak-js-bower
+$ cp <keycloak.min.js from dist> dist/keycloak-js-bower
+```
+Edit bower.json and set version (include -beta -rc, but not -final). Create tag.
+
+## Update OpenShift Cartridge
+
+See https://github.com/keycloak/openshift-keycloak-cartridge for details
+
+## Update Docker image
+
+Instructions TBD
+
+## Maven central
+
+Wait for sync with Maven central (happens every few hours)
+
+## Announce
+
 * Update Magnolia site to link keycloak docs and announcements.
 * Write a blog and email about release including links to download, migration guide, docs, and blurb about what's new
-
-* Update Bower (instructions TBD)
-* Update OpenShift Cartridge (instructions TBD)
-* Update Docker image (instructions TBD)
-* Run all integration tests against tag (instructions TBD)
-* Wait for sync to maven central (instructions TBD)
