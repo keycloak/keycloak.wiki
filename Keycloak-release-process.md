@@ -68,7 +68,7 @@ Instructions TBD
 
 ## Maven central
 
-Wait for sync with Maven central (happens every few hours)
+Releases are automatically synced to Maven central, but this can take up to one day
 
 ## Announce
 
