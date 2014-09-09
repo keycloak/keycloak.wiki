@@ -2,7 +2,7 @@
 
 ### PBKDF2
 
-* Hash passwords stored in the database - users can configure number of iterations
+* Hash passwords in database - number of iterations is configurable through admin console
 
 ### SHA256 with RSA
 
