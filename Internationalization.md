@@ -11,7 +11,7 @@ Locale to use is first of the following that returns a result:
 * Options set by user
 * Default locale for realm
 
-#### Options to override locale
+### Options to override locale
 
 We could provide an option to change the locale on login forms and account management. This could be enabled on a realm basis. We can store the selected locale in a cookie as well as associated with a user.
 
