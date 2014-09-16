@@ -27,7 +27,7 @@ If the locale cookie is present that locale should always be used. If not availa
 
 ### What should be internationalized
 
-Our built-in themes should only internationalize messages. We should strive to make templates, stylesheets and images work on all locales.
+Our built-in themes should only internationalize messages. We should strive to make templates, stylesheets and images work on locales we support so we don't need to maintain multiple of these.
 
 * Messages
 * Templates
