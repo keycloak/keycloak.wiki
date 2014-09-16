@@ -11,9 +11,13 @@ Locale to use is first of the following that returns a result:
 * `Accept-Language` header
 * Default locale for realm
 
+### Realm config
+
+It should be possible to enable internationalization for a realm, as well as configure a list of supported locales.
+
 ### Manually configure locale
 
-If enabled in the realm users should be able to manually set the locale. This can be done either by selecting a drop-down on the login forms and account management. Or by editing the users profile.
+If realm has internationalization enabled users should be able to manually set the locale in a drop-down through the login forms and account management. Users should also be able to set a locale for their account when registering and also through the edit profile.
 
 Once a user has selected a locale we should store the choice in a locale cookie. This cookie should have the maximum age.
 
