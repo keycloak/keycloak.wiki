@@ -15,6 +15,8 @@ Locale to use is first of the following that returns a result:
 
 It should be possible to enable internationalization for a realm, as well as configure a list of supported locales.
 
+We could also have a separate option to enable/disable drop-down to select locale.
+
 ### Manually configure locale
 
 If realm has internationalization enabled users should be able to manually set the locale in a drop-down through the login forms and account management. Users should also be able to set a locale for their account when registering and also through the edit profile.
