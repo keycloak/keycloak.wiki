@@ -6,7 +6,7 @@ Notes with regards to supporting internationalization of login forms and account
 
 Locale to use is first of the following that returns a result:
 
-* Locale manually configured by user
+* Manually configured by user
 * `ui_locales` query param
 * `Accept-Language` header
 * Default locale for realm
