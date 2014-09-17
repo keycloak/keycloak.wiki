@@ -14,6 +14,7 @@ Further it should be possible to automate the staging of the test environment or
 
 * Server
 * Adapters
+* Demo
 
 # Adapter testing
 
