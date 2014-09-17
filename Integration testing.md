@@ -1,3 +1,17 @@
+# General
+
+It should be possible to run the same testsuite with a different combination of:
+
+* Server environment (Keycloak deployed to WF, EAP, AS7, Docker, OpenShift)
+* Client (for adapter testing)
+* Browser (Chrome, Firefox, Internet Explorer)
+* OS (Linux, Windows)
+* DB (Oracle, MySQL, MongoDB, etc..)
+
+Further it should be possible to automate the staging of the test environment or manually create an environment.
+
+# Adapter testing
+
 We should provide a adapter testsuite that can run against:
 
 * Embedded server and client
