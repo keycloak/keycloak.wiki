@@ -21,6 +21,10 @@ Not everything is applicable to all adapters, so we need to have a mechanism to 
 * Expired refresh token
 * Expired session
 * Remember me
+* SSL Required
+* CORS
+* Use resource roles
+* Use realm roles
 * Admin URL
     * Push logout
     * Push not-before
