@@ -13,6 +13,10 @@ Further it should be possible to automate the staging of the test environment or
 # Categories
 
 * Server
+    * Account management
+    * Login forms
+    * Admin console
+    * Admin endpoints
 * Adapters
 * Demo
 
