@@ -17,6 +17,8 @@ Further it should be possible to automate the staging of the test environment or
     * Login forms
     * Admin console
     * Admin endpoints
+    * Social
+    * LDAP / federation
 * Adapters
 * Demo
 
