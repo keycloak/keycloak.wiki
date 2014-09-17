@@ -1,4 +1,4 @@
-# General
+# Overview
 
 It should be possible to run the same testsuite with a different combination of:
 
@@ -9,6 +9,11 @@ It should be possible to run the same testsuite with a different combination of:
 * DB (Oracle, MySQL, MongoDB, etc..)
 
 Further it should be possible to automate the staging of the test environment or manually create an environment.
+
+# Categories
+
+* Server
+* Adapters
 
 # Adapter testing
 
