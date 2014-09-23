@@ -209,4 +209,4 @@ No config
 
 # scheduled
 
-* interval (long) - default interval for running scheduled tasks
+* interval (long) - default interval in seconds for running scheduled tasks (default 60)
