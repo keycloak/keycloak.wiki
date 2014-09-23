@@ -1,49 +1,40 @@
-## connectionsJpa / default
+# Overview
 
-### Configure database connection
+`keycloak-server.json` contains server-wide configuration options for providers. The overall format is:
 
-Datasource (default)
-
-* dataSource - specifies the name of the datasource to use
-* jta - specifies whether or not the datasource is jta enabled or not
-
-JDBC connection (testing)
-
-* url - JDBC connection url to use to connect to the database
-* driver - JDBC driver to use to connect to the database
-* driverDialect - Database dialect, in most cases this is not required
-* user - JDBC connection user name
-* password - JDBC connection password
-
-Persistence unit
-
-* unitName - specify the name of a custom persistence unit name. If this is enabled all other options are ignored and it's required to create a custom persistence.xml with all configuration
-
-### Common options
-
-* databaseSchema - if specified the database schema is automatically verified or updated. Valid options are validate, update, create or create-drop
-* showSql - enable writing SQL statements to the console (alternatively set log category org.hibernate.SQL to DEBUG)
-* formatSql - enable pretty print of SQL statements to log or console
-
-### Examples
-
-Datasource:
-
-    "connectionsJpa": {
-        "default": {
-            "dataSource": "java:jboss/datasources/KeycloakDS",
-            "databaseSchema": "update"
+    {
+      'spi-name':
+        'provider': 'default-provider',
+        'default-provider': {
+          'config-option': 'value'
         }
     }
 
-JDBC connection:
+The `provider` attribute is optional and specifies the default provider to use if there is more than one provider available for an SPI. 
 
-    "connectionsJpa": {
-        "default": {
-            "url": "jdbc:h2:mem:test",
-            "driver": "org.h2.Driver",
-            "user": "sa",
-            "password": "",
-            "databaseSchema": "update"
-        }
-    }
+Each SPI has it's own section, with an optional section for each provider of each SPI. The options available for a specific provider is up to the provider itself and as these are pluggable there's no fixed schema available. The sections below lists the available SPI and our built-in providers (including their config options).
+  
+# account
+
+## freemarker
+
+No config
+
+# connectionsJpa
+
+## default
+
+* unitName (string) - jpa unit-name
+* dataSource (string)  - jpa data-source
+* jta (boolean) - specify if data-source is jta enabled
+* url (string) - jdbc url
+* driver (string) - jdbc driver
+* user (string) - jdbc username
+* password (string) - jdbc password
+* driverDialect (string) - set Hibernate dialect (not generally required)
+* databaseSchema (string) - auto-update schema (update, validate, create-drop, drop)
+* showSql (boolean) - show sql output for debug
+* formatSql (boolean) - format sql output for debug
+
+There are 3 ways to configure the database. Recommended way is to use a datasource (dataSource, jta). If datasources are not available in the environment you're using you can specify JDBC connection options directly (url, driver, user, password). Finally you can also use your own persistence.xml (unitName), in this case all other options are ignored.
+
