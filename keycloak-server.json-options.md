@@ -16,13 +16,13 @@ Each SPI has it's own section, with an optional section for each provider of eac
   
 # account
 
-## freemarker
+### freemarker
 
 No config
 
 # connectionsJpa
 
-## default
+### default
 
 * unitName (string) - jpa unit-name
 * dataSource (string)  - jpa data-source
@@ -38,3 +38,13 @@ No config
 
 There are 3 ways to configure the database. Recommended way is to use a datasource (dataSource, jta). If datasources are not available in the environment you're using you can specify JDBC connection options directly (url, driver, user, password). Finally you can also use your own persistence.xml (unitName), in this case all other options are ignored.
 
+# connectionsMongo
+
+### default
+    
+* host (string) - mongodb hostname
+* port (int) - mongodb port
+* db (string) - mongodb db-name
+* cleanOnStartup (boolean) - clear database on startup (used for testing/dev, default false)
+* user (string) - mongodb username
+* password (string) - mongodb password        
