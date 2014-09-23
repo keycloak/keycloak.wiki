@@ -169,3 +169,44 @@ No config
 ### folder
 
 * dir (string) - path to directory with themes
+
+
+# timer
+
+### basic
+
+No config
+
+
+# user
+
+### jpa
+
+No config
+
+### mongo
+
+No config
+
+
+# userCache
+
+### mem
+
+* maxSize (int) - maximum users to cache
+
+### none
+
+No config
+
+
+# userFederation
+
+### ldap
+
+No config
+
+
+# scheduled
+
+* interval (long) - default interval for running scheduled tasks
