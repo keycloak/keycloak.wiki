@@ -1,3 +1,11 @@
+# Realm
+
+Use JPA or Mongo and disable realm cache. Support for cache invalidation will be added soon.
+
+# User
+
+Use JPA or Mongo and disable user cache. Support for cache invalidation will be added soon.
+
 # Infinispan User Session Provider
 
 ## Configure in keycloak-server.json
