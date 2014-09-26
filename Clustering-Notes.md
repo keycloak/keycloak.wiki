@@ -1,44 +1,83 @@
 # Realm
 
-Use JPA or Mongo and disable realm cache. Support for cache invalidation will be added soon.
+Used shared database for clustering.
+
+## Realm Cache
+
+Use Infinispan realm cache for clustering. Only recommended modes are local or invalidation.
+
+Enable in `keycloak-server.json` with:
+
+    "realmCache": {
+      "provider": "infinispan"
+    }
+
 
 # User
 
-Use JPA or Mongo and disable user cache. Support for cache invalidation will be added soon.
+Used shared database for clustering.
 
-# Infinispan User Session Provider
+## User cache
 
-## Configure in keycloak-server.json
+Not support in clustering yet. Disable user cache with:
 
-### Local mode
+    "userCache": {
+      "provider": "infinispan"
+    }
+
+
+# User Sessions
+
+Use Infinispan user sessions for clustering. Enable with:
 
     "userSessions": {
       "provider" : "infinispan"
     }
 
-### Replicated mode
 
-    "userSessions": {
-      "provider" : "infinispan",
-      "infinispan" : {
-        "cacheMode" : "replicated",
-        "async": false
-      }
+# Configure Infinispan
+
+Infinispan can be configured in `keycloak-server.json` or `standalone*.xml`.
+
+## Configure in keycloak-server.json
+
+Non-clustered (default values, so not required):
+
+    "connectionsInfinispan": {
+        "default": {
+            "caches": {
+                "sessions": {
+                    "cacheMode": "local"
+                },
+                "realms": {
+                    "cacheMode": "local"
+                }
+            }
+        }
     }
 
-### Distributed mode
+Clustered:
 
-    "userSessions": {
-      "provider" : "infinispan",
-      "infinispan" : {
-        "cacheMode" : "distributed",
-        "async" : false,
-        "segments" : 60,
-        "owners" : 2
-      }
+    "connectionsInfinispan": {
+        "default": {
+            "transport": true,
+            "caches": {
+                "sessions": {
+                    "cacheMode": "distributed",
+                    "async": false,
+                    "segments": 60,
+                    "owners": 2,
+                },
+                "realms": {
+                    "cacheMode": "invalidation"
+                }
+            }
+        }
     }
 
-## Configure in standalone*.xml
+In distributed cache mode segments configure number of shards, and owners configure how many nodes each shard is replicated to. Sessions cache can also be used in `replicated` mode.
+
+## Configure in standalone.xml
 
 `keycloak-server.json`:
 
@@ -51,31 +90,23 @@ Use JPA or Mongo and disable user cache. Support for cache invalidation will be 
 
 `standalone.xml`:
 
-### Local mode
+Non-clustered:
 
     <subsystem xmlns="urn:jboss:domain:infinispan:2.0">
       <cache-container name="keycloak" jndi-name="infinispan/Keycloak" start="EAGER">
         <local-cache name="sessions"/>
+        <local-cache name="realms"/>
       </cache-container>
       ...
     </subsystem>
 
-### Replicated mode
+Clustered:
 
     <subsystem xmlns="urn:jboss:domain:infinispan:2.0">
       <cache-container name="keycloak" jndi-name="infinispan/Keycloak" start="EAGER">
         <transport lock-timeout="60000"/>
-        <replicated-cache name="sessions"/>
-      </cache-container>
-      ...
-    </subsystem>
-
-### Distributed mode
-
-    <subsystem xmlns="urn:jboss:domain:infinispan:2.0">
-      <cache-container name="keycloak" jndi-name="infinispan/Keycloak" start="EAGER">
-        <transport lock-timeout="60000"/>
-        <distributed-cache name="sessions" mode="SYNC" owners="1" segments="100"/>
+        <distributed-cache name="sessions" mode="SYNC" owners="2" segments="60"/>
+        <invalidation-cache name="realms" mode="SYNC"/>
       </cache-container>
       ...
     </subsystem>
