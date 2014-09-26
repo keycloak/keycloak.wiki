@@ -79,3 +79,8 @@ Use JPA or Mongo and disable user cache. Support for cache invalidation will be 
       </cache-container>
       ...
     </subsystem>
+
+# Log config
+
+* `org.keycloak.connections.infinispan` - Infinispan container (debug)
+* `org.keycloak.models.cache.InfinispanRealmCache` - adding/removing entries to realm cache (trace)
