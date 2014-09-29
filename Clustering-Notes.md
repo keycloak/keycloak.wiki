@@ -21,10 +21,6 @@ Used shared database for clustering.
 
 Not support in clustering yet. Disable user cache with:
 
-    "userCache": {
-      "provider": "infinispan"
-    }
-
 
 # User Sessions
 
