@@ -111,3 +111,61 @@ Clustered:
 
 * `org.keycloak.connections.infinispan` - Infinispan container (debug)
 * `org.keycloak.models.cache.InfinispanRealmCache` - adding/removing entries to realm cache (trace)
+
+# Encrypt JGroups
+
+`        <subsystem xmlns="urn:jboss:domain:jgroups:2.0" default-stack="udp">
+            <stack name="udp">
+                <transport type="UDP" socket-binding="jgroups-udp"/>
+                <protocol type="PING"/>
+                <protocol type="MERGE3"/>
+                <protocol type="FD_SOCK" socket-binding="jgroups-udp-fd"/>
+                <protocol type="FD_ALL"/>
+                <protocol type="VERIFY_SUSPECT"/>
+                <protocol type="pbcast.NAKACK2"/>
+                <protocol type="UNICAST3"/>
+                <protocol type="pbcast.STABLE"/>
+                <protocol type="pbcast.GMS"/>
+                <protocol type="ENCRYPT">
+                    <property name="key_store_name">
+                        ${jboss.server.config.dir}/defaultStore.keystore
+                    </property>
+                    <property name="store_password">
+                        changeit
+                    </property>
+                    <property name="alias">
+                        myKey
+                    </property>
+                </protocol>
+                <protocol type="UFC"/>
+                <protocol type="MFC"/>
+                <protocol type="FRAG2"/>
+                <protocol type="RSVP"/>
+            </stack>
+            <stack name="tcp">
+                <transport type="TCP" socket-binding="jgroups-tcp"/>
+                <protocol type="MPING" socket-binding="jgroups-mping"/>
+                <protocol type="MERGE2"/>
+                <protocol type="FD_SOCK" socket-binding="jgroups-tcp-fd"/>
+                <protocol type="FD"/>
+                <protocol type="VERIFY_SUSPECT"/>
+                <protocol type="pbcast.NAKACK2"/>
+                <protocol type="UNICAST3"/>
+                <protocol type="pbcast.STABLE"/>
+                <protocol type="pbcast.GMS"/>
+                <protocol type="ENCRYPT">
+                    <property name="key_store_name">
+                        ${jboss.server.config.dir}/defaultStore.keystore
+                    </property>
+                    <property name="store_password">
+                        changeit
+                    </property>
+                    <property name="alias">
+                        myKey
+                    </property>
+                </protocol>
+                <protocol type="MFC"/>
+                <protocol type="FRAG2"/>
+                <protocol type="RSVP"/>
+            </stack>
+        </subsystem>`
