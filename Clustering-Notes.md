@@ -114,7 +114,11 @@ Clustered:
 
 # Encrypt JGroups
 
-`        <subsystem xmlns="urn:jboss:domain:jgroups:2.0" default-stack="udp">
+`keytool -genseckey -alias myKey -keypass changeit -storepass changeit  -keyalg Blowfish -keysize 56 -keystore defaultStore.keystore -storetype  JCEKS`
+
+[JGroups manual](http://www.jgroups.org/manual/index.html#Security)
+
+        <subsystem xmlns="urn:jboss:domain:jgroups:2.0" default-stack="udp">
             <stack name="udp">
                 <transport type="UDP" socket-binding="jgroups-udp"/>
                 <protocol type="PING"/>
@@ -168,4 +172,4 @@ Clustered:
                 <protocol type="FRAG2"/>
                 <protocol type="RSVP"/>
             </stack>
-        </subsystem>`
+        </subsystem>
