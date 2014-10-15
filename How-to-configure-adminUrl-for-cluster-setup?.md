@@ -2,13 +2,13 @@
 
 **When to use it:** It can be safely used just if your applications are distributable (ie. they are using replicated http sessions) and applications are deployed on same cluster hosts like keycloak (For example keycloak deployed on http://node1:8080/auth and http://node2:8080/auth and "myapp" deployed on http://node1:8080/myapp and http://node2:8080/myapp. Now when keycloak request is served on node2, it will send request to invalidate httpSession of application to http://node2:8080/myapp). The point is that in distributable applications could session invalidation happen on any cluster node and it's propagated to other cluster nodes by Application server.
 
-**http://${adapter.session.host}:8080/myapp** -- KC will track hosts where is particular HttpSession served and it will send session invalidation message to appropriate cluster node with deployed application. For example application is deployed on http://node1:8080/myapp and http://node2:8080/myapp . Now HttpSession "session1" is sticky-session served on cluster node "node2" . When keycloak invalidates this session, it will send request directly to http://node2:8080/myapp .
+**http://${application.session.host}:8080/myapp** -- KC will track hosts where is particular HttpSession served and it will send session invalidation message to appropriate cluster node with deployed application. For example application is deployed on http://node1:8080/myapp and http://node2:8080/myapp . Now HttpSession "session1" is sticky-session served on cluster node "node2" . When keycloak invalidates this session, it will send request directly to http://node2:8080/myapp .
 
 **When to use it:** Always when (1) can't be used, but the condition is that application hosts must be accessible to host where is keycloak deployed (must be on same network, so keycloak is able to contact them directly). 
 
 It's ideal configuration for distributable applications deployed on different host than keycloak or for non-distributable applications deployed either on same or different nodes than keycloak. Good thing is that it doesn't send requests through load-balancer and hence helps to reduce network traffic.
 
-**http://loadbalancer:8080/myapp?jsessionid=${adapter-session-state}** - KC will send invalidation request to loadbalancer node, which will be able to resend it to appropriate node with deployed application due to jsessionid parameter (for distributable applications you can omit jsessionid parameter as invalidation can happen on any cluster node). 
+**http://loadbalancer:8080/myapp?jsessionid=${application_session_state}** - KC will send invalidation request to loadbalancer node, which will be able to resend it to appropriate node with deployed application due to jsessionid parameter (for distributable applications you can omit jsessionid parameter as invalidation can happen on any cluster node). 
 
 **When to use it:** Just when (1) or (2) can't be used. On other words, it is good for case when Keycloak is not able to directly access cluster nodes where is application deployed (they are on different private network) and can access just load balancer. 
 
