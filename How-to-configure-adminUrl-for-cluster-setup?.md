@@ -7,9 +7,3 @@
 **When to use it:** Always when (1) can't be used, but the condition is that application hosts must be accessible to host where is keycloak deployed (must be on same network, so keycloak is able to contact them directly). 
 
 It's ideal configuration for distributable applications deployed on different host than keycloak or for non-distributable applications deployed either on same or different nodes than keycloak. Good thing is that it doesn't send requests through load-balancer and hence helps to reduce network traffic.
-
-**http://loadbalancer:8080/myapp?jsessionid=${application_session_state}** - KC will send invalidation request to loadbalancer node, which will be able to resend it to appropriate node with deployed application due to jsessionid parameter (for distributable applications you can omit jsessionid parameter as invalidation can happen on any cluster node). 
-
-**When to use it:** Just when (1) or (2) can't be used. On other words, it is good for case when Keycloak is not able to directly access cluster nodes where is application deployed (they are on different private network) and can access just load balancer. 
-
-**Warn:** Setup when KC is not able to contact application nodes directly is not ideal as you won't be able to safely send "global" logout events (Like logoutAll or push new notBefore configuration of the realm) as those events need to be send to all cluster nodes where is application deployed. 
