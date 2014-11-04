@@ -34,3 +34,4 @@ Test:
         * Audit Listener Sysout
         * Audit Provider Mem
         * Auth Properties
+* Upgrade from previous version (db upgrade)
