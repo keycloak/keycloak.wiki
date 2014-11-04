@@ -29,6 +29,8 @@ Test:
         * <a href="http://localhost:8080/oauth-client/">Third Party</a>
         * <a href="http://localhost:8080/oauth-client-cdi/">Third Party CDI</a>
     * JS Console (local and remote)
+    * Multi Tenant
+    * Admin Client
     * Theme
     * Providers
         * Audit Listener Sysout
