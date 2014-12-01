@@ -5,7 +5,7 @@ Those should be quite done once proposed changes will be merged to hawtio.
 - SSH -- Done with DirectAccessGrantsLoginModule, so people are able to login to Fuse via SSH with username/password from keycloak
 - JMX access through RMI -- Done with DirectAccessGrantsLoginModule similarly like SSH
 
-Instructions for hawtio, SSH and JMX are on https://github.com/mposolda/hawtio/blob/hawtio-keycloak/sample-keycloak-integration/README.md (Not sure what is best place to share them)
+Instructions for hawtio, SSH and JMX are on https://github.com/mposolda/hawtio/blob/hawtio-keycloak/sample-keycloak-integration/README.md (Not sure if hawtio codebase is best place to share them, maybe location will be changed later)
 
 ## Applications
 Mostly TODO
