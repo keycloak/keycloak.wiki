@@ -30,7 +30,7 @@ $ mvn -Pdistribution deploy
 
 * Login to Nexus and release the maven repository uploads in the staging area.
 
-* Upload src and distro zips to sf.net/projects/keycloak
+* Upload src and distro zips to sf.net/projects/keycloak.  This includes appliance, war-dist, each adapter, and proxy distros.  You need to create an adapters folder on sf.net and each uploaded adapter there.
 
 * Upload documentation to docs.jboss.org
 ```
