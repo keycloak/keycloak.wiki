@@ -41,6 +41,13 @@ No config
 There are 3 ways to configure the database. Recommended way is to use a datasource (dataSource, jta). If datasources are not available in the environment you're using you can specify JDBC connection options directly (url, driver, user, password). Finally you can also use your own persistence.xml (unitName), in this case all other options are ignored.
 
 
+# connectionsJpaUpdater
+
+### liquibase
+
+No config
+
+
 # connectionsMongo
 
 ### default
