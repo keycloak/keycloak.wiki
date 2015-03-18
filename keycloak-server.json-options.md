@@ -21,6 +21,12 @@ Each SPI has it's own section, with an optional section for each provider of eac
 
 No config
 
+# connectionsFile
+
+### default
+
+* directory (string) - Directory for JSON file persistence
+* fileName (string)  - File name for JSON file persistence
 
 # connectionsJpa
 
