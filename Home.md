@@ -1,1 +1,1 @@
-Welcome to the keycloak wiki!
+Moved to https://github.com/keycloak/keycloak/tree/master/misc
