@@ -1,1 +1,1 @@
-https://github.com/keycloak/keycloak/tree/master/misc
+Moved to https://github.com/keycloak/keycloak/tree/master/misc
