@@ -3,3 +3,4 @@
 * More detail explanation of Keycloak core concepts
 * How to run on Amazon, Azure, etc.
 * Using Keycloak capabilities within a Client Application
+* Improved organization / grouping of REST endpoints.
