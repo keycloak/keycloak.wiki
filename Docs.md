@@ -10,3 +10,6 @@
 * The use of the term authentication and authorization needs to be carefully checked. I noticed the OAuth2 spec seems to lack discipline with the use of authN and authZ. I find it very confusing when I see the wrong term used, authN and authZ are very distinct concepts.
 * All CLI commands need matching man pages.
 * Conditional OTP - There is no docs for this ATM
+* Additional to the already mentioned architecural insights: how do things work together, how is the transaction model (e.g. to write correct user federations, etc)
+* How do different flows for identity providers work and how does the configuration UI for these work (first broker flow, browser, etc), some sequence diagrams maybe?
+* Explanation of role mappers (Blog and doc is mentioning these, but there is no doc, examples help everywhere)
