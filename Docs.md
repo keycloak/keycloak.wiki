@@ -1,3 +1,4 @@
+* Talk about built in clients
 * Guidelines for protecting keycloak client and admin endpoints. 
 * Document Published endpoints for server 
 * More detail explanation of Keycloak core concepts
