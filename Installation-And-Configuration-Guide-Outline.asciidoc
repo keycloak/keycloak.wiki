@@ -13,7 +13,8 @@
 .. Mongo DB (Community Only)
 . HTTP Server Configuration
 .. SSL/HTTPS Requirements and Modes
-.. Setup SSL/HTTPS
+.. Setup SSL/HTTPS for Standalone Server
+.. Setup Keycloak behind a Reverse Proxy
 .. Setup Server As Root Context
 . Configuring Server Outgoing Connections
 .. Basic settings
