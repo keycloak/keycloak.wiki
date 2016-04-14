@@ -7,12 +7,13 @@
 .. Standalone
 .. Standalone and Clustered
 .. Domain and Clustered
-. Setup Server As Root Context
-. Enable SSL/HTTPS
-. Configure the Database
-.. Built in DB
-.. Relational Database Setup
-.. MongoDB Setup (Community Only)
+. HTTP Server Configuration
+.. SSL/HTTPS Requirements and Modes
+.. Setup SSL/HTTPS
+.. Setup Server As Root Context
+. Configuring Server Outgoing Connections
+.. Basic settings
+.. Securing Outgoing Server Requests
 . Enable Clustering
 .. Configure a Shared Database
 ... Serialized Startup via DB Lock
@@ -22,4 +23,4 @@
 .. Realm Cache
 .. User Cache
 .. Disabling/Clearing caches
-. Create Initial Admin User
+
