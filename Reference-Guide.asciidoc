@@ -67,6 +67,13 @@
 ... Import in Admin Console
 .. Service Accounts
 .. Consent
+.. Scope
+.. Tailoring Token and Assertion Generation
+... OIDC
+.... Role mappings
+.... Attribute mappings
+... SAML
+.. Client Templates
 .. Client Registration REST API
 . Roles
 .. Composite Roles
@@ -140,6 +147,7 @@
 ... Login, Broker, IDP Initiated URLs
 .. Server Administration
 .. Client Registration
+.. Guidelines for protecting URL resources on server
 . Plugging Security Vulnerabilities
 .. Realm Security Headers
 .. Brute Force Detection
