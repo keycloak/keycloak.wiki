@@ -60,8 +60,11 @@
 .. Configuring OIDC Client
 ... Client Access Types
 ... Walk through each config option
+... Application Clustering
+.... Admin URL configuration
 .. Create SAML Client
 ... Walk through each config option
+... Import in Admin Console
 .. Service Accounts
 .. Consent
 .. Client Registration REST API
@@ -87,23 +90,27 @@
 .. First Login Flow
 ... Default First Login Flow
 . Tailoring Look and Feel
-.. Themes Overview
-.. Theme types
-.. Configure theme
-.. Default themes
-.. Creating a theme
-... Stylesheets
-... Scripts
-... Images
-... Messages
-... Modifying HTML
+.. Themes
+... Theme types
+... Configure theme
+... Default themes
+... Creating a theme
+.... Stylesheets
+.... Scripts
+.... Images
+.... Messages
+.... Modifying HTML
 .... Deploying themes
+.. Custom User Attributes
+... In admin console
+... In registration page
+... In user account profile page
 . User Registration
 .. Recaptcha
 .. Modifying Look and feel
 . Reset Credentials
 .. Tailoring email text
-. User Self-Service Application
+. User Account Profile Application
 .. Tailoring Self-Service look and feel
 .. Managing Grants
 . User Session Management
@@ -133,3 +140,28 @@
 ... Login, Broker, IDP Initiated URLs
 .. Server Administration
 .. Client Registration
+. Plugging Security Vulnerabilities
+.. Realm Security Headers
+.. Brute Force Detection
+. Hacker Attack Vectors
+.. CORS
+... Keycloak Support for CORS
+.. SSL/HTTPS Requirement
+.. CSRF Attacks
+.. Clickjacking
+.. Compromised Access Codes
+.. Compromised access and refresh tokens
+.. Open redirectors
+.. Password guess: brute force attacks
+.. Password database compromised
+.. SQL Injection attacks
+.. Limiting Scope
+. Migration/Provisioning
+.. Import/Export Facility
+.. Migrate database
+.. Migrate keycloak-server.json
+.. Migrate providers
+.. Migrate themes
+.. Migrate application
+.. Version specific migration
+
