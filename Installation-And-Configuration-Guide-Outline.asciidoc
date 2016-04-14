@@ -7,6 +7,10 @@
 .. Standalone
 .. Standalone and Clustered
 .. Domain and Clustered
+. Database Setup
+.. Built in DB
+.. Shared Relational DB
+.. Mongo DB (Community Only)
 . HTTP Server Configuration
 .. SSL/HTTPS Requirements and Modes
 .. Setup SSL/HTTPS
