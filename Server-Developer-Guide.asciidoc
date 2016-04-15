@@ -1,0 +1,41 @@
+. Overview
+.. Supplied SPIs
+. OIDC Direct Access Grants
+. Custom User Attributes
+.. In admin console
+.. In registration page
+.. In user account profile page
+. Admin REST API
+. Providers and SPIs (Community Only
+.. Implementing a SPI
+... Show info from you SPI implementation in Keycloak admin console
+.. Registering provider implementations
+... Register a provider using Modules
+... Register a provider using file-system
+... Configuring a provider
+... Disabling a provider
+.. Available SPIs
+. Custom User Storage/Federation (Community Only)
+. Custom Authentication, Registration, and Required Actions (Community Only)
+.. Terms
+.. Algorithm Overview
+.. Authenticator SPI Walk Through
+... Packaging Classes and Deployment
+... Implementing an Authenticator
+... Implementing an AuthenticatorFactory
+... Adding Authenticator Form
+... Adding Authenticator to a Flow
+.. Required Action Walkthrough
+... Packaging Classes and Deployment
+... Implement the RequiredActionProvider
+... Implement the RequiredActionFactory
+... Enable Required Action
+.. Modifying/Extending the Registration Form
+... Implementation FormAction Interface
+... Packaging the Action
+... Adding FormAction to the Registration Flow
+.. Modifying Forgot Password/Credential Flow
+.. Modifying First Broker Login Flow
+.. Authentication of clients
+... Default implementations
+... Implement your own client authenticator
