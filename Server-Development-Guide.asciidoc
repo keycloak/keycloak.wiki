@@ -1,10 +1,24 @@
 . Overview
 .. Supplied SPIs
 . OIDC Direct Access Grants
-. Custom User Attributes
-.. In admin console
-.. In registration page
-.. In user account profile page
+. Tailoring Look and Feel
+.. Themes
+... Theme types
+... Configure theme
+... Default themes
+... Creating a theme
+.... Stylesheets
+.... Scripts
+.... Images
+.... Messages
+.... Modifying HTML
+.... Deploying themes
+.. Custom User Attributes
+... In admin console
+... In registration page
+... In user account profile page
+.. Tailoring Account Profile look and feel
+.. Tailoring email text
 . Admin REST API
 . Providers and SPIs (Community Only
 .. Implementing a SPI
@@ -39,3 +53,11 @@
 .. Authentication of clients
 ... Default implementations
 ... Implement your own client authenticator
+. Auditing and Events
+.. Event types
+.. Event Listener
+.. Event Store
+. Custom User Federation
+.. Writing your own LDAP Mapper (Community Only)
+.. Writing your own User Federation Provider ( Community Only )
+
