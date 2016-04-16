@@ -96,29 +96,11 @@
 .. User Session Data
 .. First Login Flow
 ... Default First Login Flow
-. Tailoring Look and Feel
-.. Themes
-... Theme types
-... Configure theme
-... Default themes
-... Creating a theme
-.... Stylesheets
-.... Scripts
-.... Images
-.... Messages
-.... Modifying HTML
-.... Deploying themes
-.. Custom User Attributes
-... In admin console
-... In registration page
-... In user account profile page
 . User Registration
 .. Recaptcha
 .. Modifying Look and feel
 . Reset Credentials
-.. Tailoring email text
 . User Account Profile Application
-.. Tailoring Self-Service look and feel
 .. Managing Grants
 . User Session Management
 .. Session Timeouts and Token Lifespans
@@ -127,7 +109,6 @@
 .. Revocation Policies
 . Auditing and Events
 .. Event types
-.. Event Listener
 .. Event Store
 .. Configure Events Settings for Realm
 . User Federation
@@ -137,8 +118,6 @@
 .. Connect to LDAP over SSL
 .. Sync of LDAP users to Keycloak
 .. LDAP/Federation mappers
-.. Writing your own LDAP Mapper (Community Only)
-.. Writing your own User Federation Provider ( Community Only )
 . Auth Server URL REST Endpoints
 .. OIDC
 ... Login, Broker
