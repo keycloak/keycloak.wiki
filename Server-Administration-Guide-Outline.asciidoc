@@ -5,14 +5,6 @@
 . Core Concepts
 .. Terms
 .. Architecture
-.. Protocols
-... OIDC
-.... Browser Login
-.... Direct Grant (REST client)
-... SALM
-.... Browser Login
-.... SAML ECP (Rest Client)
-... Saml vs. OIDC
 . Installation and Boot
 .. Refer to Installation guide
 .. Create initial Master Realm admin user
@@ -55,6 +47,15 @@
 .... ApacheDS testing Kerberos server
 ... Credential delegation
 ... Troubleshooting
+. SSO Authentication Protocols
+.. OIDC
+... Authorization Code flow (show all URLs)
+... Implicit Flow 
+... Direct Grant (REST client)
+.. SAML
+... Browser Login
+... SAML ECP (Rest Client)
+.. Saml vs. OIDC
 . Managing Clients
 .. Built-in clients
 .. Configuring OIDC Client
