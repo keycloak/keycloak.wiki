@@ -132,6 +132,7 @@
 .. Realm Security Headers
 .. Brute Force Detection
 . Hacker Attack Vectors
+.. Make sure to discuss Security Defenses tab!!!
 .. CORS
 ... Keycloak Support for CORS
 .. SSL/HTTPS Requirement
