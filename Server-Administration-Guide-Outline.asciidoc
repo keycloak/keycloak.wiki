@@ -80,6 +80,8 @@
 .. Composite Roles
 .. Realm Roles
 .. Client Roles
+.. User Role Mappings
+.. Default Roles
 . Groups
 .. Groups vs. Roles
 . Identity Brokering
@@ -97,11 +99,8 @@
 .. User Session Data
 .. First Login Flow
 ... Default First Login Flow
-. User Registration
-.. Recaptcha
-.. Modifying Look and feel
-. Reset Credentials
 . User Account Profile Application
+.. Account Roles
 .. Managing Grants
 . User Session Management
 .. Session Timeouts and Token Lifespans
@@ -119,15 +118,6 @@
 .. Connect to LDAP over SSL
 .. Sync of LDAP users to Keycloak
 .. LDAP/Federation mappers
-. Auth Server URL REST Endpoints
-.. OIDC
-... Login, Broker
-... Broker
-.. SAML
-... Login, Broker, IDP Initiated URLs
-.. Server Administration
-.. Client Registration
-.. Guidelines for protecting URL resources on server
 . Plugging Security Vulnerabilities
 .. Realm Security Headers
 .. Brute Force Detection
