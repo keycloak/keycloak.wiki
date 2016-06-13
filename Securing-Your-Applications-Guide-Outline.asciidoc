@@ -1,9 +1,0 @@
-. Overview
-.. What are client adapters?
-.. Languages, Protocols and Platforms Supported
-.. Choosing a Protocol for your Platform
-. OIDC
-.. Include all adapter docs
-. SAML
-.. Include all adapter docs
-.. Link to mod-auth-mellon
